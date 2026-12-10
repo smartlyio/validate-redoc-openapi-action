@@ -27,7 +27,7 @@
   "author": "Valtteri Virtanen (virtanen.valtteri@smartly.io)",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "1.11.1",
+    "@actions/core": "3.0.1",
     "redoc": "2.1.5",
     "redoc-cli": "0.13.21"
   },
